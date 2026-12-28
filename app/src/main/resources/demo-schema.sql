@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS demo_seed_history (
+    seed_name VARCHAR(100) PRIMARY KEY
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
