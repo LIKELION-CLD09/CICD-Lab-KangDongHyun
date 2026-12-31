@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: my-app
-          image: ghcr.io/likelion-cld09/cicd-lab-kangdonghyun:sha-684164d
+          image: ghcr.io/likelion-cld09/cicd-lab-kangdonghyun:sha-0f9af48
           env:
             - name: DB_URL
               value: "jdbc:mysql://mysql:3306/part2?allowPublicKeyRetrieval=true&sslMode=DISABLED"
